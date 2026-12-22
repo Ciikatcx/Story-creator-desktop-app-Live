@@ -89,7 +89,8 @@ Write the page your readers see one time. Pick a design and its colours, and the
 - **Locks.** Lock a finished story, or just one site's version, and see what has changed since.
 - **Undo** for everything, and older versions are kept.
 - **Backups** to a folder you choose, made by themselves.
-- **Bring in what you already have:** FictionLab saves, PromptGremlins files, AiRP exports and character cards. For any other text there's a template, one for each site.
+- **Bring in what you already have:** FictionLab saves, PromptGremlins files, AiRP exports and character cards. Or drop a whole folder of texts and pictures, and the app sorts it into a story. There's also a template for each site.
+- **Tips for each site:** what your story is missing there, and what would work better.
 
 ![A map of how three characters are tied together](pictures/relationships.png)
 

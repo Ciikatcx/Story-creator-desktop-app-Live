@@ -1,5 +1,14 @@
 # What's new
 
+## 1.4.0 (22 December 2026)
+
+- **Drop a whole folder on your library,** with texts, characters and pictures all mixed up. The app sorts it into a story, shows you where everything goes, and asks about what it isn't sure of. No AI needed. Your own files stay as they are.
+- **Character cards inside pictures** can be imported, and one long document is cut up at its headings.
+- **Tips for each site:** what your story is missing there, and what would work better. Say "Not for this story" to the ones you don't want.
+- **KAGESEKAI and ISEKAI ZERO ask before you export** about things that can get an account banned, and show where in your text they are. You can always go on.
+- **Every preview shows the pictures in your intro.** If a site's intro has none yet, one button puts your story's pictures in.
+- FictionLab's lore cards show their pictures, like on the site.
+
 ## 1.3.0 (22 December 2026)
 
 - **What changed since you posted.** Tell the app when you've posted a story, and each site's page lists what to update there: the old and new text side by side, a copy button, and a tick when it's done. For stories you marked as posted before this version, press one button first, so the app knows what the site has.
