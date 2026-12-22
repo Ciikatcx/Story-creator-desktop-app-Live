@@ -1,5 +1,19 @@
 # What's new
 
+## 1.2.0 (22 December 2026)
+
+- **All of a story's pictures in one place.** The Pictures page (it was called Assets) has the covers, your characters' pictures, and ones that are only for the intro.
+- **A cover for each site.** Wide for FictionLab, tall for ISEKAI ZERO, and so on. Any picture of the story can be a cover. A site without its own gets the one that fits best, cut to its shape.
+- **Pictures in your intro.** Pick any picture of the story, or drop a new one right on the text. Under each site's version you see which pictures made it in, and what's left for you to do.
+- **Keep videos with your story:** MP4, MOV and WebM. A video can also be the cover video on AiRP, ISEKAI ZERO and KAGESEKAI.
+- **Your library in the shape you like:** tall or wide pictures, in four shapes.
+- Pictures show in their real shape where you add them.
+- Connecting an AI is explained step by step, with an example.
+- Importing a FictionLab save no longer warns about things the import itself added, and the other messages say more clearly what to do.
+- Short keywords, like "fin", no longer set off other words on AiRP. The app takes care of it.
+- PromptGremlins gets your own animal and item entries as proper cards.
+- The intro's preview no longer loads pictures from the web before you ask.
+
 ## 1.1.0 (22 December 2026)
 
 - **Your intro, written once for every site.** Pick a design, colours and a font, and see how each site gets it. You can still change it for one site only.

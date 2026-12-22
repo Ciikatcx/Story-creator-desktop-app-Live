@@ -79,6 +79,7 @@ Write the page your readers see one time. Pick a design and its colours, and the
 ### Everything about your story in one place
 
 - **Cast, places and lore**, each with their own page, pictures and keywords. Drop a picture straight onto a character.
+- **All its pictures and videos in one library**, with a cover for each site in the shape it wants.
 - **A map of relationships**, so you can see who's lying to whom.
 - **A story bible:** all of it as one document that's easy to read, to save, print or share, with or without the secrets.
 - **Checks for your text:** eyes that change colour, ages that don't add up, and themes you forgot to mention.
@@ -212,7 +213,7 @@ Already have a story? Click **Import**. FictionLab saves, PromptGremlins files, 
 
 ## Connect an AI
 
-Click **Connect an AI** at the top of the library. Choose your program, copy the text, and put it where the app tells you:
+Click **Connect an AI** at the top of the library and choose your program. The app shows you each step, with the text to copy and an example of how it should look:
 
 - **Claude Desktop**
 - **Claude Code**
