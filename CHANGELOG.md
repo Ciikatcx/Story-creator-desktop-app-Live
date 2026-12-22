@@ -1,5 +1,19 @@
 # What's new
 
+## 1.3.0 (22 December 2026)
+
+- **What changed since you posted.** Tell the app when you've posted a story, and each site's page lists what to update there: the old and new text side by side, a copy button, and a tick when it's done. For stories you marked as posted before this version, press one button first, so the app knows what the site has.
+- **Warnings you can tick off.** Each one says what to look at. Once you've ticked it, it only comes back when something it's about changes.
+- **Your AI can fill in what's empty** in the story itself. Everything arrives as a suggestion next to your own text, and you say yes or no to each.
+- **A bar at the top of the story's pages,** with the AI button and a lock against changes.
+- **Export every site that's ready** with one button.
+- **A picture cropper.** Fit one picture to every site's shape, and save cut copies.
+- **Picture buttons open your story's pictures first.** You can still pick one from a folder.
+- **Pictures in the intro come from your story's library** on every site's page. Where a site can't take them with the import, the export says PLACEHOLDER FOR IMAGE.
+- FictionLab's fonts and colours stay in FictionLab's version of the intro. A story you imported before has a button to clean up its main one.
+- PromptGremlins takes up to 10,000 characters per text, and 300 boxes of your own.
+- Connect an AI says more clearly which steps are for the Claude app and which are for a terminal.
+
 ## 1.2.0 (22 December 2026)
 
 - **All of a story's pictures in one place.** The Pictures page (it was called Assets) has the covers, your characters' pictures, and ones that are only for the intro.

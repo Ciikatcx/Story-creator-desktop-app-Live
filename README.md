@@ -215,8 +215,8 @@ Already have a story? Click **Import**. FictionLab saves, PromptGremlins files, 
 
 Click **Connect an AI** at the top of the library and choose your program. The app shows you each step, with the text to copy and an example of how it should look:
 
-- **Claude Desktop**
-- **Claude Code**
+- **The Claude app**, for its chats and its Code tab
+- **Claude Code in a terminal**
 - **ChatGPT's desktop app and Codex**
 
 The AI can then read your stories and guides, and write with you. Older versions are kept, so you can always go back. It can't publish anything. What an AI reads is sent to the company that runs it, as with anything else you show it.
