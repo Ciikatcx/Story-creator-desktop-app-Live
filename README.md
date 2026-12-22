@@ -70,15 +70,25 @@ The app knows each site's size limits and content rules. It shows what's too lon
 
 ![The Platforms page, showing which sites are ready](pictures/platforms.png)
 
+### One intro, six sites
+
+Write the page your readers see one time. Pick a design and its colours, and the app turns it into what each site can show: a finished page for ISEKAI ZERO and KAGESEKAI, a styled intro for FictionLab, a list of blocks for AiRP. Then change it for one site if you want to.
+
+![The intro of a story with the design Lamplight, the way ISEKAI ZERO shows it](pictures/intro.png)
+
 ### Everything about your story in one place
 
 - **Cast, places and lore**, each with their own page, pictures and keywords. Drop a picture straight onto a character.
 - **A map of relationships**, so you can see who's lying to whom.
+- **A story bible:** all of it as one document that's easy to read, to save, print or share, with or without the secrets.
+- **Checks for your text:** eyes that change colour, ages that don't add up, and themes you forgot to mention.
+- **Your own templates** for characters, intros and whole stories, and a file to share them with.
 - **Several openings**, stats and trackers, your own notes, and a review checklist.
 - **A library** as covers, a list, or a board you drag stories across, from idea to published.
 - **Locks.** Lock a finished story, or just one site's version, and see what has changed since.
 - **Undo** for everything, and older versions are kept.
-- **Bring in what you already have:** FictionLab saves, AiRP stories and character cards.
+- **Backups** to a folder you choose, made by themselves.
+- **Bring in what you already have:** FictionLab saves, PromptGremlins files, AiRP exports and character cards. For any other text there's a template, one for each site.
 
 ![A map of how three characters are tied together](pictures/relationships.png)
 
@@ -96,7 +106,7 @@ Nine themes, including light, pure black, and one in the colours of each site. P
 
 ### Works with AI, and without
 
-You can connect Claude or ChatGPT's desktop apps and let them read and edit your stories with you. It's optional, everything works without it. [How to connect one](#connect-an-ai)
+You can connect Claude or ChatGPT's desktop apps and let them read and edit your stories with you. Ask it to adapt a story to a site, and you get its suggestions one by one, next to your own text. You say yes or no to each. It's optional, everything works without it. [How to connect one](#connect-an-ai)
 
 ---
 
@@ -196,7 +206,9 @@ Without the terminal: right-click the file, **Properties**, **Permissions**, and
 4. Open a site in the menu on the left to see how it looks there, and change what should be different.
 5. Click **Export**. The app tells you what to do on that site, step by step.
 
-Already have a story? Click **Import** and pick a FictionLab save, an AiRP story or a character card.
+New here? **Show me around** gives you a two-minute tour, and the **?** on every page explains what you're looking at.
+
+Already have a story? Click **Import**. FictionLab saves, PromptGremlins files, AiRP exports and character cards work as they are. For everything else there's a template to put your text into.
 
 ## Connect an AI
 
@@ -220,15 +232,21 @@ Each release also has a file called `SHA256SUMS.txt`, if you want to check that 
 
 ### Where are my stories?
 
-In a folder called **Story Creator** inside your **Documents**. If your Linux has no Documents folder, it's in your home folder. You can move it in **Settings**. They're ordinary text files and pictures, so you can back them up by copying the folder.
+In a folder called **Story Creator** inside your **Documents**. If your Linux has no Documents folder, it's in your home folder. You can move it in **Settings**. They're ordinary text files and pictures.
+
+The app also keeps backups in **Story Creator Backups**, next to it. Put them on another drive in **Settings** if you have one. To get an older version back, press **Bring one back** there. It comes back as a story of its own, and replaces nothing.
 
 ### Does it send my stories anywhere?
 
-No. There's no account and no tracking, and the app doesn't upload anything. Your stories only leave your computer when you put them on a site yourself, or connect an AI.
+No. There's no account and no tracking, and the app doesn't upload anything. It only asks GitHub once a day if there's a newer version, and you can turn that off. Your stories only leave your computer when you put them on a site yourself, or connect an AI.
 
 ### How do I update?
 
-Download the newest version from this page and install it over the old one. With the AppImage, replace the file. Your stories aren't touched.
+The app tells you when there's a new version. Click **Install**, and it updates and opens again. Your stories and settings stay as they are. Nothing is downloaded before you click, and you can turn the check off in **Settings**.
+
+**Do you have version 1.0?** It can't do this yet. Download the newest version from this page once, and install it over the old one. With the AppImage, replace the file.
+
+What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ### How do I remove it?
 
