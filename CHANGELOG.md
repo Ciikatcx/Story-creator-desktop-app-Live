@@ -1,5 +1,11 @@
 # What's new
 
+## 1.4.1 (23 December 2026)
+
+- **Pictures are sorted into folders.** Every story has an `images` folder now, with a folder in it for each character, place, item and so on. Say who a picture belongs to, and its file moves there.
+- **WebP pictures become PNG** when you add them, and look exactly the same. Moving ones stay as they are.
+- **Your older stories are sorted the first time you open them.** Nothing in the story itself changes, and the WebP files are kept in its `.history` folder. After that, version 1.4.0 and older can't open the story any more.
+
 ## 1.4.0 (22 December 2026)
 
 - **Drop a whole folder on your library,** with texts, characters and pictures all mixed up. The app sorts it into a story, shows you where everything goes, and asks about what it isn't sure of. No AI needed. Your own files stay as they are.
