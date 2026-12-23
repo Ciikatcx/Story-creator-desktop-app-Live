@@ -1,5 +1,11 @@
 # What's new
 
+## 1.4.2 (23 December 2026)
+
+- **Simpler picture folders.** In a story's `images` folder, each section now has one folder, like `locations` or `items`, instead of one for every card.
+- **Characters still have a folder each,** and pictures from a "character extras" section go in there too.
+- Your stories are sorted again the first time you open them. Every picture stays the same.
+
 ## 1.4.1 (23 December 2026)
 
 - **Pictures are sorted into folders.** Every story has an `images` folder now, with a folder in it for each character, place, item and so on. Say who a picture belongs to, and its file moves there.
