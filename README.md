@@ -6,7 +6,9 @@
 
 **Write your interactive story once. Use it on six sites.**
 
-A desktop app for Windows, Mac and Linux. Your stories stay on your own computer.
+FictionLab · PromptGremlins · ISEKAI ZERO · KAGESEKAI · AiRP · Story Canvas
+
+A free desktop app for Windows, Mac and Linux. Your stories stay on your own computer.
 
 </div>
 
@@ -37,82 +39,140 @@ A desktop app for Windows, Mac and Linux. Your stories stay on your own computer
 
 <p align="center">These links always give you the newest version. The first time you open the app, Windows and Mac will warn you about it. <a href="#why-does-my-computer-warn-me">Here's why.</a></p>
 
-![The library, with seven stories and what each one still needs](pictures/library.png)
+![The Stories page, with seven stories as covers](pictures/stories.png)
 
-**On this page:** [What it does](#what-it-does) · [Install on Windows](#windows) · [Install on Mac](#mac) · [Install on Linux](#linux) · [Your first story](#your-first-story) · [Connect an AI](#connect-an-ai) · [Questions](#questions)
+**On this page:** [How it works](#how-it-works) · [The six sites](#the-six-sites) · [What's in it](#whats-in-it) · [Install it](#install-it) · [Your first story](#your-first-story) · [Connect an AI](#connect-an-ai) · [Questions](#questions) · [What's new](CHANGELOG.md)
 
 ---
 
-## What it does
+## How it works
 
-You write a story one time: the premise, the characters, the places, the rules, the opening. Story Creator turns it into a version for each of these sites:
+Story Creator is for people who write stories that others play with an AI, on more than one site or only on one.
 
-| Site | How your story gets there |
-|---|---|
-| **FictionLab** | Import one file |
-| **PromptGremlins** | Import the characters, then the story |
-| **ISEKAI ZERO** | Copy and paste, with a button for each box |
-| **KAGESEKAI** | Link it to your ISEKAI ZERO story, or copy and paste |
-| **AiRP** | Import one file, then finish on the site |
-| **Story Canvas** | Its own Smart Import, or copy and paste |
+1. **Write** the story one time: the people, the places, the rules, the first message.
+2. **Look** at it on each site. Every site has a preview that looks like its own editor, and a page the way readers see it.
+3. **Check** it. The app knows what's too long, what's missing and what a site doesn't allow.
+4. **Export** it. You get a file, or texts to copy, and a list of steps for that site.
+5. **Post it yourself**, when you're ready. Change the story later, and the app shows you what to update on each site.
 
-**Nothing gets published by accident.** Every export starts out private. You publish it yourself, on the site, when you're ready. The app never logs in anywhere.
+A change in the story reaches every site. A change on one site's page only counts there.
+
+## The six sites
+
+| Site | How your story gets there | Adult stories |
+|---|---|---|
+| **FictionLab** | Import one file | Yes |
+| **PromptGremlins** | Import the characters, then the story | No, up to suggestive |
+| **ISEKAI ZERO** | Copy and paste, with a button for each box | No, up to M17 |
+| **KAGESEKAI** | Link it to your ISEKAI ZERO story, or copy and paste | Yes |
+| **AiRP** | Import one file, then finish on the site | Yes |
+| **Story Canvas** | Its own Smart Import, or copy and paste | Yes |
+
+Pictures don't travel with an import on most sites. The app tells you which picture goes where, and you add them on the site.
+
+**What it never does:**
+
+- **It never publishes for you.** Every export starts out private, and the app never logs in anywhere.
+- **It never cuts your text to make it fit.** It tells you what's too long, and won't export a version with an error in it.
+- **It never sends your stories anywhere.** No account, no tracking. They're ordinary files on your computer.
+
+---
+
+## What's in it
 
 ### See it the way the site shows it
 
-Every site has its own preview that looks and works like the real editor. Type in it, and only that site's version changes. Your story stays as it was. What only the real site can do is marked "On the site".
+Type in a site's preview, and only that site's version changes. Your story stays as it was. What only the real site can do is marked "On the site".
 
-**View as a reader** shows the other side: your story's page the way visitors see it, on a phone or a desktop, and what they don't get to see.
+![The same story in the previews of all six sites](pictures/previews.png)
 
-![Previews of all six sites, filled with the same story](pictures/previews.png)
+### See it the way your readers do
+
+**View as a reader** shows your story's page the way visitors get it, on a phone or a desktop. It also lists what they don't get to see, and warns you when a secret would show.
+
+![The same story as readers see it on a phone, on five sites](pictures/readers.png)
+
+### One intro, fourteen looks
+
+Write the page your readers see first one time. Pick a design, change its colours, and put your own pictures in. The app turns it into what each site can show: a finished page for ISEKAI ZERO and KAGESEKAI, a styled intro for FictionLab, blocks for AiRP.
+
+Don't want to start from nothing? **Start from my story** fills a page with your own characters, places and pictures. It can be a letter, a newspaper, a case file, a status window, a quest notice or an invitation.
+
+![One intro in eight of the fourteen designs](pictures/intros.png)
 
 ### Know what's wrong before the site tells you
 
-The app knows each site's size limits and content rules. It shows what's too long, what's missing and what a site won't allow. It never cuts your text without telling you, and it won't export a version with an error in it.
+The checks run while you write. Red ones stop an export. Yellow ones are for you to judge, and you tick them off when you've looked. You're also warned about the things that can get an account banned on ISEKAI ZERO and KAGESEKAI, and shown where they are in your text. Each site has tips for what your story could still use there.
 
-![The Platforms page, showing which sites are ready](pictures/platforms.png)
+![The Platforms page, with six sites that are ready and three warnings](pictures/platforms.png)
 
-### One intro, six sites
+### A library for what you want to use again
 
-Write the page your readers see one time. Pick one of fourteen designs and its colours, and the app turns it into what each site can show: a finished page for ISEKAI ZERO and KAGESEKAI, a styled intro for FictionLab, a list of blocks for AiRP. Then change it for one site if you want to.
+Save a character with all their pictures, a whole world, or an idea you had on the train. One button puts it in any story. Each story gets its own copy, so changing one never changes the other.
 
-![The intro of a story with the design Lamplight, the way ISEKAI ZERO shows it](pictures/intro.png)
+![The library, with four characters](pictures/library.png)
 
-### Everything about your story in one place
+### Never start from an empty page
 
-- **Cast, places and lore**, each with their own page, pictures and keywords. Drop a picture straight onto a character.
-- **All its pictures and videos in one place**, with a cover for each site in the shape it wants.
-- **A map of relationships**, so you can see who's lying to whom.
-- **A story bible:** all of it as one document that's easy to read, print or share, with or without the secrets. Save it as PDF or Word.
-- **Checks for your text:** eyes that change colour, ages that don't add up, and themes you forgot to mention.
-- **Templates to start from,** for every site and for each one: whole stories, character cards, first messages, instructions and intros. Make your own, and share them as a file.
+- **More than 80 templates:** whole stories, character cards for seven genres, first messages, instructions, places and intros. Some fit every site, some are made for one. Save your own, and share them as a file.
 - **Presets** for the instructions you use in every story, saved for each site.
-- **Several openings**, stats and trackers, your own notes, and a review checklist.
-- **A library** for characters, worlds and ideas you want to use again. They keep their pictures, and one button puts them in any story.
-- **All your stories** as covers, a list, or a board you drag stories across, from idea to published.
-- **Locks.** Lock a finished story, or just one site's version, and see what has changed since.
-- **Undo** for everything, and older versions are kept.
-- **Backups** to a folder you choose, made by themselves.
-- **Bring in what you already have:** FictionLab saves, PromptGremlins files, AiRP exports and character cards. Or drop a whole folder of texts and pictures, and the app sorts it into a story. There's also a template for each site.
-- **Tips for each site:** what your story is missing there, and what would work better.
+- **More than 50 guides:** characters, dialogue, villains, romance, horror, pacing and more, and how each site works, with its rules. Don't agree with one? Swap in your own version. The original stays.
+
+![The Templates page](pictures/templates.png)
+
+### See how everyone is tied together
+
+A map shows who is family, who are friends, and who's lying to whom. Click somebody to see only their ties.
 
 ![A map of how three characters are tied together](pictures/relationships.png)
 
-### Guides built in
+### An AI that asks first
 
-More than 30 guides: how to write characters, openings, villains, romance, horror and more, character templates for seven genres, and a guide and the rules for each site. Don't agree with one? Swap in your own version. The original stays.
+Connect Claude or ChatGPT's desktop apps, and they can read your stories and the guides, and write with you. Say "suggest it", and every change waits next to your own text with a reason. You say yes or no to each one. An AI can't accept its own suggestions, can't change a story you've locked, and can't publish anything.
 
-![A guide about worldbuilding](pictures/guides.png)
+**You don't need one.** Everything in the app works without. [How to connect one](#connect-an-ai)
+
+![Three suggestions from an AI, each next to the text as it is now](pictures/suggestions.png)
 
 ### Make it yours
 
-Nine themes, including light, pure black, and one in the colours of each site. Pick your own accent colour, text size and writing font.
+Nine themes: dark, light, pure black, and one in the colours of each site. Pick your own accent colour, text size and writing font.
 
-![The Stories page in six of the themes](pictures/themes.png)
+![The Stories page in six of the nine themes](pictures/themes.png)
 
-### Works with AI, and without
+### And the rest
 
-You can connect Claude or ChatGPT's desktop apps and let them read and edit your stories with you. Ask it to adapt a story to a site, and you get its suggestions one by one, next to your own text. You say yes or no to each. It's optional, everything works without it. [How to connect one](#connect-an-ai)
+**Writing**
+
+- Cast, places and lore, each with their own page, pictures and keywords
+- Several openings, stats and trackers, and your own notes
+- Checks for eyes that change colour, ages that don't add up, and themes you forgot to mention
+- A review checklist for when you think you're done
+- A story bible: the whole story in one document, with or without the secrets, as PDF, Word, a web page or text
+
+**Pictures and videos**
+
+- All of a story's pictures and videos in one place, sorted into folders for you
+- A cover for each site in the shape it wants, and a cropper to make it fit
+- Videos play in the app. Its guides say how to get one onto ISEKAI ZERO and KAGESEKAI
+
+**Keeping things safe**
+
+- Undo, and older versions of everything
+- Backups, made by themselves, in a folder you choose
+- Locks for a finished story, or for just one site's version
+
+**Bringing in what you have**
+
+- FictionLab saves, PromptGremlins files, AiRP exports and character cards, also the ones inside pictures
+- A whole folder of texts and pictures: drop it in, and the app sorts it into a story
+- A template for every site, for text you copied from there
+
+**Finding your way**
+
+- Your stories as covers, a list, or a board you drag them across, from idea to published
+- `Ctrl+K` (`Cmd+K` on a Mac) jumps to anything in the open story
+- `F1` or the **?** explains the page you're on
 
 ---
 
@@ -206,15 +266,17 @@ Without the terminal: right-click the file, **Properties**, **Permissions**, and
 
 ## Your first story
 
-1. Click **New story**, give it a title, and choose SFW or NSFW.
-2. Fill in **Brief & Design** and **Story**, then add people under **Cast**. If you don't know where to start, open **Guides**.
-3. Under **Platforms**, switch on the sites you want.
-4. Open a site in the menu on the left to see how it looks there, and change what should be different.
+1. Click **New story**, give it a title, and choose SFW or NSFW. Pick a template under **Start with**, or an empty one.
+2. Open **Cast** and turn the first person into somebody. Then write the first message under **Story**. It shows you what the story is really about.
+3. Add the backstory, the instructions, and a place or two.
+4. Under **Platforms**, switch on one site. Open it in the menu on the left to see how it looks there, and fix what's red.
 5. Click **Export**. The app tells you what to do on that site, step by step.
 
-New here? **Show me around** gives you a two-minute tour, and the **?** on every page explains what you're looking at.
+One site first. The others are quick once the first one is right.
 
-Already have a story? Click **Import**. FictionLab saves, PromptGremlins files, AiRP exports and character cards work as they are. For everything else there's a template to put your text into.
+New here? **Show me around** gives you a two-minute tour, and the guide **How Story Creator Works** is the first one in the list.
+
+Already have a story? Click **Import**. FictionLab saves, PromptGremlins files, AiRP exports and character cards work as they are. You can also drop a whole folder of texts and pictures on the Stories page. For everything else there's a template to put your text into.
 
 ## Connect an AI
 
@@ -224,7 +286,13 @@ Click **Connect an AI** at the top of the Stories page and choose your program. 
 - **Claude Code in a terminal**
 - **ChatGPT's desktop app and Codex**
 
-The AI can then read your stories and guides, and write with you. Older versions are kept, so you can always go back. It can't publish anything. What an AI reads is sent to the company that runs it, as with anything else you show it.
+Then ask for what you need, by name:
+
+> In *The Lantern Inn*, write a rival for Mara. She wants the inn, and she's right about something. Suggest it.
+
+"Suggest it" puts the change in the app for you to decide. "Save it" changes the story, and the old version is kept. The guide **How Story Creator Works** has requests you can copy.
+
+What an AI reads is sent to the company that runs it, as with anything else you show it.
 
 ---
 
@@ -238,7 +306,7 @@ Each release also has a file called `SHA256SUMS.txt`, if you want to check that 
 
 ### Where are my stories?
 
-In a folder called **Story Creator** inside your **Documents**. If your Linux has no Documents folder, it's in your home folder. You can move it in **Settings**. They're ordinary text files and pictures.
+In a folder called **Story Creator** inside your **Documents**. If your Linux has no Documents folder, it's in your home folder. You can move it in **Settings**. They're ordinary text files and pictures, with a folder for each story.
 
 The app also keeps backups in **Story Creator Backups**, next to it. Put them on another drive in **Settings** if you have one. To get an older version back, press **Bring one back** there. It comes back as a story of its own, and replaces nothing.
 
