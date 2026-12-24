@@ -74,21 +74,22 @@ The app knows each site's size limits and content rules. It shows what's too lon
 
 ### One intro, six sites
 
-Write the page your readers see one time. Pick a design and its colours, and the app turns it into what each site can show: a finished page for ISEKAI ZERO and KAGESEKAI, a styled intro for FictionLab, a list of blocks for AiRP. Then change it for one site if you want to.
+Write the page your readers see one time. Pick one of fourteen designs and its colours, and the app turns it into what each site can show: a finished page for ISEKAI ZERO and KAGESEKAI, a styled intro for FictionLab, a list of blocks for AiRP. Then change it for one site if you want to.
 
 ![The intro of a story with the design Lamplight, the way ISEKAI ZERO shows it](pictures/intro.png)
 
 ### Everything about your story in one place
 
 - **Cast, places and lore**, each with their own page, pictures and keywords. Drop a picture straight onto a character.
-- **All its pictures and videos in one library**, with a cover for each site in the shape it wants.
+- **All its pictures and videos in one place**, with a cover for each site in the shape it wants.
 - **A map of relationships**, so you can see who's lying to whom.
 - **A story bible:** all of it as one document that's easy to read, print or share, with or without the secrets. Save it as PDF or Word.
 - **Checks for your text:** eyes that change colour, ages that don't add up, and themes you forgot to mention.
 - **Templates to start from,** for every site and for each one: whole stories, character cards, first messages, instructions and intros. Make your own, and share them as a file.
 - **Presets** for the instructions you use in every story, saved for each site.
 - **Several openings**, stats and trackers, your own notes, and a review checklist.
-- **A library** as covers, a list, or a board you drag stories across, from idea to published.
+- **A library** for characters, worlds and ideas you want to use again. They keep their pictures, and one button puts them in any story.
+- **All your stories** as covers, a list, or a board you drag stories across, from idea to published.
 - **Locks.** Lock a finished story, or just one site's version, and see what has changed since.
 - **Undo** for everything, and older versions are kept.
 - **Backups** to a folder you choose, made by themselves.
@@ -107,7 +108,7 @@ More than 30 guides: how to write characters, openings, villains, romance, horro
 
 Nine themes, including light, pure black, and one in the colours of each site. Pick your own accent colour, text size and writing font.
 
-![The library in six of the themes](pictures/themes.png)
+![The Stories page in six of the themes](pictures/themes.png)
 
 ### Works with AI, and without
 
@@ -217,7 +218,7 @@ Already have a story? Click **Import**. FictionLab saves, PromptGremlins files, 
 
 ## Connect an AI
 
-Click **Connect an AI** at the top of the library and choose your program. The app shows you each step, with the text to copy and an example of how it should look:
+Click **Connect an AI** at the top of the Stories page and choose your program. The app shows you each step, with the text to copy and an example of how it should look:
 
 - **The Claude app**, for its chats and its Code tab
 - **Claude Code in a terminal**

@@ -1,5 +1,16 @@
 # What's new
 
+## 1.7.0 (24 December 2026)
+
+- **A library for what you want to use again.** Save a character, a world or a story idea there, with all its pictures, and one button puts it in any story. Everything is a copy, so the story it came from keeps its own.
+- **Ideas without a story.** Write one down in the library before you forget it, and start a story with it later.
+- **Eight new designs for your intro,** fourteen in all: parchment, front page, poster, status window, blossom, grimoire, postcard and gala. Each shows a small picture of your own page before you pick it.
+- **Pages from your story's own world:** a letter, a front page, a case file, a status window, a quest notice or an invitation, filled in with your story's names. They work with every design.
+- **Your AI can use the library too:** "Add Ines from my library to The Lantern Inn." It never replaces or deletes anything in there.
+- The page with all your stories is only called Stories now, so "library" means one thing.
+- Fixed: the Templates page and the New story window kept the processor busy the whole time they were open.
+- **Good to know:** a story or template that uses one of the new designs can't be opened by 1.6.0 or older. Update every computer you write on.
+
 ## 1.6.0 (24 December 2026)
 
 - **A Templates page, next to the guides.** Sorted by site, with a section for exactly what each template is for: character cards, first messages, instructions, intros, locations, whole stories and more. There are templates for every site, and some made for each one. Yours are there too.
