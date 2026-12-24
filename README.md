@@ -85,7 +85,8 @@ Write the page your readers see one time. Pick a design and its colours, and the
 - **A map of relationships**, so you can see who's lying to whom.
 - **A story bible:** all of it as one document that's easy to read, print or share, with or without the secrets. Save it as PDF or Word.
 - **Checks for your text:** eyes that change colour, ages that don't add up, and themes you forgot to mention.
-- **Your own templates** for characters, intros and whole stories, and a file to share them with.
+- **Templates to start from,** for every site and for each one: whole stories, character cards, first messages, instructions and intros. Make your own, and share them as a file.
+- **Presets** for the instructions you use in every story, saved for each site.
 - **Several openings**, stats and trackers, your own notes, and a review checklist.
 - **A library** as covers, a list, or a board you drag stories across, from idea to published.
 - **Locks.** Lock a finished story, or just one site's version, and see what has changed since.

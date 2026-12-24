@@ -1,5 +1,18 @@
 # What's new
 
+## 1.6.0 (24 December 2026)
+
+- **A Templates page, next to the guides.** Sorted by site, with a section for exactly what each template is for: character cards, first messages, instructions, intros, locations, whole stories and more. There are templates for every site, and some made for each one. Yours are there too.
+- **Presets for your instructions, one site at a time.** The boxes that tell the AI how to behave have a Presets button now, like Custom Instructions on FictionLab or the AI Reminder on ISEKAI ZERO. Save what you wrote, and put it in your next story with one click. Save one box, or all of a site's as a set.
+- **How Story Creator Works,** a new guide at the top: what the app does, what guides and templates are for, and how to ask an AI for things, with requests you can copy. There's also a new one about survival stories.
+- **View as a reader shows more on ISEKAI ZERO and KAGESEKAI:** the tabs next to Plot, a page for each character, and Extended Casts. KAGESEKAI has its own colours, and a tip tells you when something readers can see may give a secret away.
+- **Videos play in the app:** in the intro on ISEKAI ZERO and KAGESEKAI, and as a cover on the sites that have cover videos. The guide says how to get one onto the site.
+- **AiRP:** stories you exported there come in whole, with every character, tidbit and tag. Pictures that are on AiRP already go back with the export, as links in a second file. We haven't seen yet whether AiRP keeps them, so tell us if you try it.
+- **Suggestions tell you when your text has changed since,** so an old one can't replace your newer words by accident. An AI also sees what's still waiting for you.
+- **Character sheets** have three more lines, and the cards for events and open threads ask for more.
+- Your AI can use templates by name: "Write a rival with my template Liar."
+- Fixed: in a small window, the library's buttons ran off the side.
+
 ## 1.5.0 (24 December 2026)
 
 - **View as a reader.** See your story's page the way visitors do, on a phone or a desktop. It's on every site's page except PromptGremlins, arranged like the real one, and it lists what readers don't get to see.
