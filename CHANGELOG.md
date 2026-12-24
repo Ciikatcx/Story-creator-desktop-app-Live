@@ -1,5 +1,17 @@
 # What's new
 
+## 1.5.0 (24 December 2026)
+
+- **View as a reader.** See your story's page the way visitors do, on a phone or a desktop. It's on every site's page except PromptGremlins, arranged like the real one, and it lists what readers don't get to see.
+- **New parts for your intro:** a timeline, levels in colours, a card for a group, and a notice.
+- **Long intros.** "Start from my story" can set up a whole page now. Pick the parts, and your characters, groups, places and pictures are filled in. A check finds example words you forgot to change.
+- **The story bible as PDF or Word,** with or without pictures and secrets.
+- **Your pictures keep their format.** Versions 1.4.1 and 1.4.2 turned WebP pictures into PNG, and this one doesn't. If you do want them changed, choose PNG, JPEG or WebP in Settings. Pictures that became PNG stay that way, and the originals are in the story's `.history` folder.
+- **Get the pictures of a FictionLab save.** Its file only has links to them. A button downloads them into your story, intro included. It tells you first that this might count as breaking FictionLab's terms, and nothing is downloaded unless you press it.
+- **ISEKAI ZERO and KAGESEKAI:** characters can go in the codex instead of the main cast. The codex no longer counts towards the 50,000 tokens, because the AI only reads it when it needs it.
+- **FictionLab tells you more before you post:** when readers can read your secrets, and when they'd see {{user}} in your intro.
+- Fixed: long summaries made the Casts tab on ISEKAI ZERO wider than the window.
+
 ## 1.4.2 (23 December 2026)
 
 - **Simpler picture folders.** In a story's `images` folder, each section now has one folder, like `locations` or `items`, instead of one for every card.

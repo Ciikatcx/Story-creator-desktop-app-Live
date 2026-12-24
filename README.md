@@ -62,6 +62,8 @@ You write a story one time: the premise, the characters, the places, the rules, 
 
 Every site has its own preview that looks and works like the real editor. Type in it, and only that site's version changes. Your story stays as it was. What only the real site can do is marked "On the site".
 
+**View as a reader** shows the other side: your story's page the way visitors see it, on a phone or a desktop, and what they don't get to see.
+
 ![Previews of all six sites, filled with the same story](pictures/previews.png)
 
 ### Know what's wrong before the site tells you
@@ -81,7 +83,7 @@ Write the page your readers see one time. Pick a design and its colours, and the
 - **Cast, places and lore**, each with their own page, pictures and keywords. Drop a picture straight onto a character.
 - **All its pictures and videos in one library**, with a cover for each site in the shape it wants.
 - **A map of relationships**, so you can see who's lying to whom.
-- **A story bible:** all of it as one document that's easy to read, to save, print or share, with or without the secrets.
+- **A story bible:** all of it as one document that's easy to read, print or share, with or without the secrets. Save it as PDF or Word.
 - **Checks for your text:** eyes that change colour, ages that don't add up, and themes you forgot to mention.
 - **Your own templates** for characters, intros and whole stories, and a file to share them with.
 - **Several openings**, stats and trackers, your own notes, and a review checklist.
@@ -240,7 +242,7 @@ The app also keeps backups in **Story Creator Backups**, next to it. Put them on
 
 ### Does it send my stories anywhere?
 
-No. There's no account and no tracking, and the app doesn't upload anything. It only asks GitHub once a day if there's a newer version, and you can turn that off. Your stories only leave your computer when you put them on a site yourself, or connect an AI.
+No. There's no account and no tracking, and the app doesn't upload anything. It asks GitHub once a day if there's a newer version, and you can turn that off. If you press the button for it, it also downloads the pictures of a FictionLab save you brought in. Your stories only leave your computer when you put them on a site yourself, or connect an AI.
 
 ### How do I update?
 
