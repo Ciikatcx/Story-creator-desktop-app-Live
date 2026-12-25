@@ -108,7 +108,7 @@ The checks run while you write. Red ones stop an export. Yellow ones are for you
 
 ### A library for what you want to use again
 
-Save a character with all their pictures, a whole world, or an idea you had on the train. One button puts it in any story. Each story gets its own copy, so changing one never changes the other. You can change everything in the library too: the same pages, with the pictures, the ties and the text.
+Save a character with all their pictures, a whole world, or an idea you had on the train. One button puts it in any story. Each story gets its own copy, so changing one never changes the other. You can change everything in the library too: the same pages, with the pictures, the ties and the text. A world has a cover of its own, and its cards are sorted by type.
 
 ![The library, with four characters](pictures/library.png)
 

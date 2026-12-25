@@ -1,5 +1,13 @@
 # What's new
 
+## 1.8.1 (25 December 2026)
+
+- **Leave the trait boxes on FictionLab and Story Canvas empty.** That's our advice now, because they often have effects you didn't ask for. Describe how someone acts in a sentence or two in their text instead. Cast has no trait box any more, and one button moves the traits you already have into the character's text. A warning tells you when a site's box is filled in, and it never stops an export.
+- **A card can become another type.** Turn a character into a creature, or a place into something of your own, in a story or in the library. The text and the pictures stay, and the app asks first when something would be lost, like an age.
+- **Worlds have a cover.** Choose one of their pictures or a new one, and cut it the way you like.
+- **A world's cards are in sections,** one for each type it has, and you can move the sections up and down.
+- **Your AI can do these too,** when you ask it to.
+
 ## 1.8.0 (25 December 2026)
 
 - **Change anything in your library.** A character there has the same page as in a story: age, traits, relationships, pictures and the text. A world's cards can be changed, added and taken out. It saves by itself, and undo works.
