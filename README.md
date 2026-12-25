@@ -6,7 +6,7 @@
 
 **Write your interactive story once. Use it on six sites.**
 
-FictionLab · PromptGremlins · ISEKAI ZERO · KAGESEKAI · AiRP · Story Canvas
+FictionLab · ISEKAI ZERO · KAGESEKAI · AiRP · Story Canvas · PromptGremlins
 
 A free desktop app for Windows, Mac and Linux. Your stories stay on your own computer.
 
@@ -62,11 +62,11 @@ A change in the story reaches every site. A change on one site's page only count
 | Site | How your story gets there | Adult stories |
 |---|---|---|
 | **FictionLab** | Import one file | Yes |
-| **PromptGremlins** | Import the characters, then the story | No, up to suggestive |
 | **ISEKAI ZERO** | Copy and paste, with a button for each box | No, up to M17 |
 | **KAGESEKAI** | Link it to your ISEKAI ZERO story, or copy and paste | Yes |
 | **AiRP** | Import one file, then finish on the site | Yes |
-| **Story Canvas** | Its own Smart Import, or copy and paste | Yes |
+| **Story Canvas** | Import one file, or copy and paste | Yes |
+| **PromptGremlins** | Import the characters, then the story | No, up to suggestive |
 
 Pictures don't travel with an import on most sites. The app tells you which picture goes where, and you add them on the site.
 
@@ -108,7 +108,7 @@ The checks run while you write. Red ones stop an export. Yellow ones are for you
 
 ### A library for what you want to use again
 
-Save a character with all their pictures, a whole world, or an idea you had on the train. One button puts it in any story. Each story gets its own copy, so changing one never changes the other.
+Save a character with all their pictures, a whole world, or an idea you had on the train. One button puts it in any story. Each story gets its own copy, so changing one never changes the other. You can change everything in the library too: the same pages, with the pictures, the ties and the text.
 
 ![The library, with four characters](pictures/library.png)
 
@@ -164,7 +164,7 @@ Nine themes: dark, light, pure black, and one in the colours of each site. Pick 
 
 **Bringing in what you have**
 
-- FictionLab saves, PromptGremlins files, AiRP exports and character cards, also the ones inside pictures
+- FictionLab saves, AiRP and Story Canvas exports, PromptGremlins files and character cards, also the ones inside pictures
 - A whole folder of texts and pictures: drop it in, and the app sorts it into a story
 - A template for every site, for text you copied from there
 
@@ -276,7 +276,7 @@ One site first. The others are quick once the first one is right.
 
 New here? **Show me around** gives you a two-minute tour, and the guide **How Story Creator Works** is the first one in the list.
 
-Already have a story? Click **Import**. FictionLab saves, PromptGremlins files, AiRP exports and character cards work as they are. You can also drop a whole folder of texts and pictures on the Stories page. For everything else there's a template to put your text into.
+Already have a story? Click **Import**. FictionLab saves, AiRP and Story Canvas exports, PromptGremlins files and character cards work as they are. You can also drop a whole folder of texts and pictures on the Stories page. For everything else there's a template to put your text into.
 
 ## Connect an AI
 

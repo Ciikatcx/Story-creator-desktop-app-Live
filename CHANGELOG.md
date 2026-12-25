@@ -1,5 +1,18 @@
 # What's new
 
+## 1.8.0 (25 December 2026)
+
+- **Change anything in your library.** A character there has the same page as in a story: age, traits, relationships, pictures and the text. A world's cards can be changed, added and taken out. It saves by itself, and undo works.
+- **The library and your stories never change each other.** What you change in one place stays there. If you do want a story's version of somebody in the library, save them there again, or ask your AI: "Bring Ines in my library up to date with The Lantern Inn."
+- **Story Canvas files, in and out.** The app reads the file Story Canvas gives you, and makes one with your characters, chapters and lorebook in it. It replaces the FictionLab file for Smart Import. Nobody has tried one of ours on the site yet, so check every box after you import it, and tell us how it went.
+- **It's clearer that you write one main story,** and that each site's version is built from it. The menu has two groups now, and the Overview lists what's left to do on the story itself in one place.
+- **Each site only lists its own errors and warnings.** FictionLab no longer tells you what AiRP minds.
+- PromptGremlins is last in every list, because it writes prompts and isn't a place to post.
+- Characters whose age is written like "Mid-thirties (35)" get it filled in when you import them.
+- Fixed: a FictionLab save without an introduction was refused as "not a FictionLab save".
+- Fixed: the story bible squeezed its text in a narrow window.
+- Fixed: What's new shows bold words as bold.
+
 ## 1.7.0 (24 December 2026)
 
 - **A library for what you want to use again.** Save a character, a world or a story idea there, with all its pictures, and one button puts it in any story. Everything is a copy, so the story it came from keeps its own.
