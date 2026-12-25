@@ -1,5 +1,26 @@
 # What's new
 
+## 2.0.0 (26 December 2026)
+
+- **Your story is written once, in full, and each site gets a version made for how that site reads.** That's what this whole version is about. Your story never adapts to a site.
+- **One card in your story, several on a site.** A site only reads so much at once. **Card templates** on a site's page writes that site's version of a card, and can put somebody's past, heart, clothes or intimate side on cards of their own. On FictionLab the main card is linked to them. You tick what gets split off, and only that site's version changes.
+- **Intimacy is a card of its own** on FictionLab, AiRP and KAGESEKAI's 18+ version. It's only offered for adults, and only where the version is NSFW.
+- **A character in your library is one tidy list,** with a box for every line and buttons for what's still empty. When you add them to a story, you choose whether its sites get one card or several.
+- **Did a story come in with its characters in pieces?** The Cast page puts each one back on one card. The sites keep the split version they had.
+- **Every site has its own templates now,** more than 180 in all, for everything you can fill in there: cards, first messages, instructions, stats, chapters, meters and more. ISEKAI ZERO and KAGESEKAI share theirs, with finished pages in HTML. The ones under App are for the story itself. Nothing is "for every site" any more.
+- **What you add on a site stays on that site.** A button puts it in your story, if you want it there.
+- **Story Canvas:** the preview has the site's new layout. The file for its import was tried on the real site, so the introduction and the character boxes arrive the way they should. The site doesn't take over content warnings from a file, and the steps tell you which ones to tick.
+- **AiRP:** tidbits can come in on a condition, if → then: when something has happened, or while something is true. The preview and the templates have them, and the steps say how to set them on the site.
+- **ISEKAI ZERO:** connect your AI to the site as well, and it can bring a story of yours into the app, and put pictures you choose in your gallery there. We've only tried it with one story so far.
+- **FictionLab:** tips about links, about cards that come in too often, and for readers on the free plan. Its guide explains the plans and models.
+- **View as a reader** shows on ISEKAI ZERO and KAGESEKAI that players can open your prompts, unless Secret Mode is on.
+- **An imported story only has the site it came from switched on,** and a new story has none. Turn on what you need under **Platforms**.
+- **Your AI reads one short guideline first,** about how your story and the sites' versions belong together, and gets a brief for each site before it writes that version.
+- **"Adult" instead of "18 or older"** in the guides, the templates and what an AI reads. It takes the number as a target. A tip tells you when your own text says it. Nobody under 18 can be in an NSFW story, as before.
+- Fixed: some pages could be scrolled far past their end.
+- Fixed: on FictionLab, rooms were linked to their house instead of the house to its rooms, and a tag the app didn't know stopped the export.
+- **Good to know:** 1.9.0 and older don't show cards that are only on one site. Update every computer you write on.
+
 ## 1.9.0 (25 December 2026)
 
 - **Your defaults: choose what everything new starts from.** The first group on the Templates page lists every kind of card, the texts of a new story, and the intro and instruction boxes of each site, with the template that's in use now. Pick another one there, or open any template and press **Make it the default**. A default character card sets the lines a new character starts with, and the ones its page offers to add.

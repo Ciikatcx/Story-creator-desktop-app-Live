@@ -55,7 +55,7 @@ Story Creator is for people who write stories that others play with an AI, on mo
 4. **Export** it. You get a file, or texts to copy, and a list of steps for that site.
 5. **Post it yourself**, when you're ready. Change the story later, and the app shows you what to update on each site.
 
-A change in the story reaches every site. A change on one site's page only counts there.
+A change in the story reaches every site. A change on one site's page only counts there. So your story stays whole, and each site gets the version that works best there.
 
 ## The six sites
 
@@ -86,6 +86,10 @@ Type in a site's preview, and only that site's version changes. Your story stays
 
 ![The same story in the previews of all six sites](pictures/previews.png)
 
+### One character, split where it helps
+
+In your story, everything about somebody is on one card. A site only reads so much at once, so its version can have their past, their heart, their clothes or their intimate side on cards of their own, which come in when a scene needs them. You tick what gets split off. Your story doesn't change.
+
 ### See it the way your readers do
 
 **View as a reader** shows your story's page the way visitors get it, on a phone or a desktop. It also lists what they don't get to see, and warns you when a secret would show.
@@ -108,13 +112,15 @@ The checks run while you write. Red ones stop an export. Yellow ones are for you
 
 ### A library for what you want to use again
 
-Save a character with all their pictures, a whole world, or an idea you had on the train. One button puts it in any story. Each story gets its own copy, so changing one never changes the other. You can change everything in the library too: the same pages, with the pictures, the ties and the text. A world has a cover of its own, and its cards are sorted by type.
+Save a character with all their pictures, a whole world, or an idea you had on the train. One button puts it in any story. Each story gets its own copy, so changing one never changes the other. A character is one tidy list there, with a box for every line. When you add them to a story, you choose whether its sites get one card or several. A world has a cover of its own, and its cards are sorted by type.
 
 ![The library, with four characters](pictures/library.png)
 
+![A character in the library: one list, sorted, with a box for every line](pictures/character.png)
+
 ### Never start from an empty page
 
-- **More than 70 templates:** whole stories, character cards for seven genres, first messages, instructions, places and intros. Some fit every site, some are made for one. Save your own, and share them as a file.
+- **More than 180 templates:** whole stories and character cards for seven genres for your story in the app, and a set for each site, for everything you can fill in there. Save your own, and share them as a file.
 - **Your defaults:** choose the template that every new character, intro or story starts from. One story can still use others.
 - **Presets** for the instructions you use in every story, saved for each site.
 - **More than 50 guides:** characters, dialogue, villains, romance, horror, pacing and more, and how each site works, with its rules. Don't agree with one? Swap in your own version. The original stays.
@@ -166,6 +172,7 @@ Nine themes: dark, light, pure black, and one in the colours of each site. Pick 
 **Bringing in what you have**
 
 - FictionLab saves, AiRP and Story Canvas exports, PromptGremlins files and character cards, also the ones inside pictures
+- A story from ISEKAI ZERO, if your AI is connected to the site and to the app
 - A whole folder of texts and pictures: drop it in, and the app sorts it into a story
 - A template for every site, for text you copied from there
 
