@@ -1,5 +1,17 @@
 # What's new
 
+## 1.9.0 (25 December 2026)
+
+- **Your defaults: choose what everything new starts from.** The first group on the Templates page lists every kind of card, the texts of a new story, and the intro and instruction boxes of each site, with the template that's in use now. Pick another one there, or open any template and press **Make it the default**. A default character card sets the lines a new character starts with, and the ones its page offers to add.
+- **One story can use other templates.** Press **Templates** at the top of a story. Your defaults stay as they are, and nothing you already wrote changes.
+- **A site's defaults never hide your own words.** They go in when you switch the site on. If you already wrote something there, the site's page asks first.
+- **Intro templates for five sites,** with four layouts each: a main character, a big cast, a world and its crew, and picture panels. They're on the Templates page, and at the intro on each site's own page. FictionLab's have hidden pictures that open with a click. Nobody has tried those on the site yet, so look at your page after you import it.
+- **The Templates page is easier to find your way in.** The list of sites stays at the top, every section folds away, and a small **+** adds a template of exactly that kind.
+- **Designs for your story bible.** It can wear any of the fourteen intro designs, on the page and in the web page, PDF and Word files.
+- **An age can be a decade.** "20s", "30s" or "early 40s" is enough, in every box, check, import and export. Somebody of 18 or 19 still needs the number, and nobody under 18 can be in an NSFW story.
+- **Your AI starts from the templates you use,** in your defaults or in that story.
+- Whole-story templates don't bring an intro design any more. The designs are still on the intro's own page.
+
 ## 1.8.1 (25 December 2026)
 
 - **Leave the trait boxes on FictionLab and Story Canvas empty.** That's our advice now, because they often have effects you didn't ask for. Describe how someone acts in a sentence or two in their text instead. Cast has no trait box any more, and one button moves the traits you already have into the character's text. A warning tells you when a site's box is filled in, and it never stops an export.

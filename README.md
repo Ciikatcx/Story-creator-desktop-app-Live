@@ -114,11 +114,12 @@ Save a character with all their pictures, a whole world, or an idea you had on t
 
 ### Never start from an empty page
 
-- **More than 80 templates:** whole stories, character cards for seven genres, first messages, instructions, places and intros. Some fit every site, some are made for one. Save your own, and share them as a file.
+- **More than 70 templates:** whole stories, character cards for seven genres, first messages, instructions, places and intros. Some fit every site, some are made for one. Save your own, and share them as a file.
+- **Your defaults:** choose the template that every new character, intro or story starts from. One story can still use others.
 - **Presets** for the instructions you use in every story, saved for each site.
 - **More than 50 guides:** characters, dialogue, villains, romance, horror, pacing and more, and how each site works, with its rules. Don't agree with one? Swap in your own version. The original stays.
 
-![The Templates page](pictures/templates.png)
+![Your defaults on the Templates page](pictures/templates.png)
 
 ### See how everyone is tied together
 
@@ -148,7 +149,7 @@ Nine themes: dark, light, pure black, and one in the colours of each site. Pick 
 - Several openings, stats and trackers, and your own notes
 - Checks for eyes that change colour, ages that don't add up, and themes you forgot to mention
 - A review checklist for when you think you're done
-- A story bible: the whole story in one document, with or without the secrets, as PDF, Word, a web page or text
+- A story bible: the whole story in one document, with or without the secrets, as PDF, Word, a web page or text, in any of the fourteen designs
 
 **Pictures and videos**
 
@@ -334,7 +335,7 @@ Your stories stay in their folder until you delete it yourself.
 
 ### Can I write adult stories?
 
-Yes, on the sites that allow it. The app knows which ones do. Everyone in an adult story has to be 18 or older with their age written down, and the app won't export it otherwise.
+Yes, on the sites that allow it. The app knows which ones do. Everyone in an adult story has to be 18 or older with their age written down (a decade like "30s" is enough), and the app won't export it otherwise.
 
 ### Something doesn't work
 
