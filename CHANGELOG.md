@@ -1,5 +1,19 @@
 # What's new
 
+## 2.1.1 (26 December 2026)
+
+A version for fixes. If you updated from 1.9.0 or older on Windows and your AI got an "invalid option" error, this is the one you need. Start your AI's program again after the update.
+
+- Fixed: **your AI couldn't list templates, read a site's brief, make a story or switch a site on,** because an update had left an old folder behind. The installer now takes out what older versions leave.
+- Fixed: **typing.** A space no longer disappears when the app saves, a box can be emptied without another text jumping in, and an intro's box stays open while you write in it.
+- **What you've written isn't lost by accident.** A half-written guide is still there when you come back, and a window with text in it asks before it closes.
+- Fixed: **deleting a card or an opening** left a site's own text for it behind, and that could block the export.
+- **Fewer false alarms.** "She cocks her head", a name like Dick, or a rule that keeps something out no longer stops an export. The app takes other people's names for typos less often, and says the same thing once.
+- **Ages in words are read too,** like "sixteen-year-old". Nobody under 18 can be in an NSFW story, as before.
+- Fixed: **importing from AiRP** left out your own calendar, hearts and hidden meters. In exports, some of your story's own rules were taken for AiRP's built-in ones and left out.
+- **Your AI can do more:** take a suggestion back, go on with one that's still waiting, suggest Story Canvas chapters, delete an opening after you say yes, and add an opening for one site only. It's told when a site doesn't have a setting, and "posted" also keeps a copy of what the site has.
+- **KAGESEKAI's gallery:** each picture has a box for its address there too. We haven't tried it on the site yet.
+
 ## 2.1.0 (26 December 2026)
 
 - **A step-by-step guide for each site,** from a finished story to a test before you post. Each has the order that works best there, and the limits for every step. Open it with **Step by step** on a site's page.
