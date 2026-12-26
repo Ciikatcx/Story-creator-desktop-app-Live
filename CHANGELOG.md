@@ -1,5 +1,20 @@
 # What's new
 
+## 2.1.0 (26 December 2026)
+
+- **A step-by-step guide for each site,** from a finished story to a test before you post. Each has the order that works best there, and the limits for every step. Open it with **Step by step** on a site's page.
+- **AiRP: pictures that turn over.** Press **Flip cards** under the intro on AiRP's page and write on the back of any picture. Press the picture to turn it over in the app. A character with a picture is a flip card already.
+- **AiRP's intro, block by block:** the list in the export now fits the site's editor. Headings and quotes are blocks of their own, and a video plays there by its YouTube or Vimeo address.
+- **Outfits on ISEKAI ZERO and KAGESEKAI.** A character's Media tab has **Loadout**, with one look for each outfit, and the cut-outs that wear it. Write the outfit under a picture in Cast, or drop folders on the app: `Mara / green cloak / happy.png` is sorted by itself.
+- **A description for every picture there,** because the AI on those sites picks pictures by it. The app writes one from the mood and the outfit, and you can change it. The export lists every file, where it goes and what to paste.
+- **What a character starts with there:** stats, items and skills have boxes of their own on the **Sheets** tab. **Fill in from the card** takes over what your story says they carry and can do.
+- **Dungeon Mind** has all of the site's settings now: a switch for each thing a function can do, the model for its pictures, and a summary of what it costs in tokens.
+- **Prompts for pictures:** a guide for Krea 2, and one for anime models that read Danbooru tags, with a list of tags that really exist.
+- **A guide for writing intimate scenes:** how explicit, which words, and lines to paste into your own story. For adults who both want it.
+- **A map of all guides** says which one you need for what. The sections on the Guides page fold away.
+- **Your AI** follows the new guides too. When you ask it to upload pictures to ISEKAI ZERO, it only uses the gallery with your story's name, and it can do all of the story's pictures, with their descriptions.
+- Fixed: **Read the guide** on a site's Tips page opened the wrong guide.
+
 ## 2.0.0 (26 December 2026)
 
 - **Your story is written once, in full, and each site gets a version made for how that site reads.** That's what this whole version is about. Your story never adapts to a site.

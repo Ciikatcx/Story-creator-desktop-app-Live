@@ -98,7 +98,7 @@ In your story, everything about somebody is on one card. A site only reads so mu
 
 ### One intro, fourteen looks
 
-Write the page your readers see first one time. Pick a design, change its colours, and put your own pictures in. The app turns it into what each site can show: a finished page for ISEKAI ZERO and KAGESEKAI, a styled intro for FictionLab, blocks for AiRP.
+Write the page your readers see first one time. Pick a design, change its colours, and put your own pictures in. The app turns it into what each site can show: a finished page for ISEKAI ZERO and KAGESEKAI, a styled intro for FictionLab, blocks for AiRP, with pictures that turn over and have text on the back.
 
 Don't want to start from nothing? **Start from my story** fills a page with your own characters, places and pictures. It can be a letter, a newspaper, a case file, a status window, a quest notice or an invitation.
 
@@ -123,7 +123,7 @@ Save a character with all their pictures, a whole world, or an idea you had on t
 - **More than 180 templates:** whole stories and character cards for seven genres for your story in the app, and a set for each site, for everything you can fill in there. Save your own, and share them as a file.
 - **Your defaults:** choose the template that every new character, intro or story starts from. One story can still use others.
 - **Presets** for the instructions you use in every story, saved for each site.
-- **More than 50 guides:** characters, dialogue, villains, romance, horror, pacing and more, and how each site works, with its rules. Don't agree with one? Swap in your own version. The original stays.
+- **More than 70 guides:** characters, dialogue, villains, romance, horror, pacing, prompts for pictures and more. For each site, one takes you through making a story step by step, another explains how it reads a story, and its rules are there too. A map says which one you need. Don't agree with one? Swap in your own version. The original stays.
 
 ![Your defaults on the Templates page](pictures/templates.png)
 
@@ -153,6 +153,7 @@ Nine themes: dark, light, pure black, and one in the colours of each site. Pick 
 
 - Cast, places and lore, each with their own page, pictures and keywords
 - Several openings, stats and trackers, and your own notes
+- What a character starts with on ISEKAI ZERO and KAGESEKAI: stats, items and skills, filled in from their card with one button
 - Checks for eyes that change colour, ages that don't add up, and themes you forgot to mention
 - A review checklist for when you think you're done
 - A story bible: the whole story in one document, with or without the secrets, as PDF, Word, a web page or text, in any of the fourteen designs
@@ -161,7 +162,9 @@ Nine themes: dark, light, pure black, and one in the colours of each site. Pick 
 
 - All of a story's pictures and videos in one place, sorted into folders for you
 - A cover for each site in the shape it wants, and a cropper to make it fit
-- Videos play in the app. Its guides say how to get one onto ISEKAI ZERO and KAGESEKAI
+- Outfits: a look for each one, with the cut-outs that wear it. Drop folders of them on the app, and it sorts them by itself
+- A short description for every picture on ISEKAI ZERO and KAGESEKAI, because the AI there picks pictures by it
+- Videos play in the app. Its guides say how to get one onto ISEKAI ZERO, KAGESEKAI and AiRP
 
 **Keeping things safe**
 
